@@ -1,0 +1,82 @@
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+CCS headless build starting... [Mon Dec 07 23:50:23 CET 2026] 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+================================================================================
+Pre processing...
+
+
+================================================================================
+Building...
+
+
+**** Clean-only build of configuration Debug for project smoke_tm4c ****
+
+"C:\\ti\\ccs1240\\ccs\\utils\\bin\\gmake" -k -j 4 clean -O 
+ 
+DEL /F  "smoke_tm4c.out" 
+DEL /F "tm4c1294ncpdt_startup_ccs.obj" "core\app.obj" "core\detector.obj" "core\sht40.obj" "core\tps8802.obj" "tivaware\uartstdio.obj" "tm4c\main.obj" 
+DEL /F "tm4c1294ncpdt_startup_ccs.d" "core\app.d" "core\detector.d" "core\sht40.d" "core\tps8802.d" "tivaware\uartstdio.d" "tm4c\main.d" 
+Could Not Find S:\ccs-workspace\smoke_tm4c\Debug\smoke_tm4c.out
+Could Not Find S:\ccs-workspace\smoke_tm4c\Debug\tivaware\uartstdio.obj
+Could Not Find S:\ccs-workspace\smoke_tm4c\Debug\tivaware\uartstdio.d
+Finished clean
+ 
+
+**** Build Finished ****
+
+**** Build of configuration Debug for project smoke_tm4c ****
+
+"C:\\ti\\ccs1240\\ccs\\utils\\bin\\gmake" -k -j 4 all -O 
+ 
+Building file: "../tm4c1294ncpdt_startup_ccs.c"
+Invoking: Arm Compiler
+"C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="S:/ccs-workspace/smoke_tm4c" --include_path="S:/firmware/core/include" --include_path="C:/ti/TivaWare_C_Series-2.2.0.295" --include_path="C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C1294NCPDT --define=TARGET_IS_TM4C129_RA2 -g --gcc --printf_support=full --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="tm4c1294ncpdt_startup_ccs.d_raw"  "../tm4c1294ncpdt_startup_ccs.c"
+Finished building: "../tm4c1294ncpdt_startup_ccs.c"
+ 
+Building file: "S:/firmware/core/src/app.c"
+Invoking: Arm Compiler
+"C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="S:/ccs-workspace/smoke_tm4c" --include_path="S:/firmware/core/include" --include_path="C:/ti/TivaWare_C_Series-2.2.0.295" --include_path="C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C1294NCPDT --define=TARGET_IS_TM4C129_RA2 -g --gcc --printf_support=full --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="core/app.d_raw" --obj_directory="core"  "S:/firmware/core/src/app.c"
+Finished building: "S:/firmware/core/src/app.c"
+ 
+Building file: "S:/firmware/core/src/sht40.c"
+Invoking: Arm Compiler
+"C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="S:/ccs-workspace/smoke_tm4c" --include_path="S:/firmware/core/include" --include_path="C:/ti/TivaWare_C_Series-2.2.0.295" --include_path="C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C1294NCPDT --define=TARGET_IS_TM4C129_RA2 -g --gcc --printf_support=full --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="core/sht40.d_raw" --obj_directory="core"  "S:/firmware/core/src/sht40.c"
+Finished building: "S:/firmware/core/src/sht40.c"
+ 
+Building file: "S:/firmware/core/src/detector.c"
+Invoking: Arm Compiler
+"C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="S:/ccs-workspace/smoke_tm4c" --include_path="S:/firmware/core/include" --include_path="C:/ti/TivaWare_C_Series-2.2.0.295" --include_path="C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C1294NCPDT --define=TARGET_IS_TM4C129_RA2 -g --gcc --printf_support=full --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="core/detector.d_raw" --obj_directory="core"  "S:/firmware/core/src/detector.c"
+Finished building: "S:/firmware/core/src/detector.c"
+ 
+Building file: "S:/firmware/core/src/tps8802.c"
+Invoking: Arm Compiler
+"C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="S:/ccs-workspace/smoke_tm4c" --include_path="S:/firmware/core/include" --include_path="C:/ti/TivaWare_C_Series-2.2.0.295" --include_path="C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C1294NCPDT --define=TARGET_IS_TM4C129_RA2 -g --gcc --printf_support=full --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="core/tps8802.d_raw" --obj_directory="core"  "S:/firmware/core/src/tps8802.c"
+Finished building: "S:/firmware/core/src/tps8802.c"
+ 
+Building file: "C:/ti/TivaWare_C_Series-2.2.0.295/utils/uartstdio.c"
+Invoking: Arm Compiler
+"C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="S:/ccs-workspace/smoke_tm4c" --include_path="S:/firmware/core/include" --include_path="C:/ti/TivaWare_C_Series-2.2.0.295" --include_path="C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C1294NCPDT --define=TARGET_IS_TM4C129_RA2 -g --gcc --printf_support=full --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="tivaware/uartstdio.d_raw" --obj_directory="tivaware"  "C:/ti/TivaWare_C_Series-2.2.0.295/utils/uartstdio.c"
+Finished building: "C:/ti/TivaWare_C_Series-2.2.0.295/utils/uartstdio.c"
+ 
+Building file: "S:/firmware/tm4c/main.c"
+Invoking: Arm Compiler
+"C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --include_path="S:/ccs-workspace/smoke_tm4c" --include_path="S:/firmware/core/include" --include_path="C:/ti/TivaWare_C_Series-2.2.0.295" --include_path="C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --define=ccs="ccs" --define=PART_TM4C1294NCPDT --define=TARGET_IS_TM4C129_RA2 -g --gcc --printf_support=full --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi --preproc_with_compile --preproc_dependency="tm4c/main.d_raw" --obj_directory="tm4c"  "S:/firmware/tm4c/main.c"
+Finished building: "S:/firmware/tm4c/main.c"
+ 
+Building target: "smoke_tm4c.out"
+Invoking: Arm Linker
+"C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/bin/armcl" -mv7M4 --code_state=16 --float_support=FPv4SPD16 -me --define=ccs="ccs" --define=PART_TM4C1294NCPDT --define=TARGET_IS_TM4C129_RA2 -g --gcc --printf_support=full --diag_warning=225 --diag_wrap=off --display_error_number --abi=eabi -z -m"smoke_tm4c.map" --heap_size=0 --stack_size=2048 -i"C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/lib" -i"C:/ti/ccs1240/ccs/tools/compiler/ti-cgt-arm_20.2.7.LTS/include" --reread_libs --diag_wrap=off --display_error_number --warn_sections --xml_link_info="smoke_tm4c_linkInfo.xml" --rom_model -o "smoke_tm4c.out" "./tm4c1294ncpdt_startup_ccs.obj" "./core/app.obj" "./core/detector.obj" "./core/sht40.obj" "./core/tps8802.obj" "./tivaware/uartstdio.obj" "./tm4c/main.obj" "../tm4c1294ncpdt.cmd"  -l"C:/ti/TivaWare_C_Series-2.2.0.295/driverlib/ccs/Debug/driverlib.lib" -llibc.a 
+<Linking>
+Finished building target: "smoke_tm4c.out"
+ 
+
+**** Build Finished ****
+
+
+================================================================================
+CCS headless build complete! 0 out of 1 projects have errors.

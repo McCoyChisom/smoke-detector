@@ -1,0 +1,24 @@
+# Build output
+build*/
+
+# Code Composer Studio: per-user workspace data and build output
+ccs-workspace/.metadata/
+ccs-workspace/RemoteSystemsTempFiles/
+ccs-workspace/*/Debug/
+ccs-workspace/*/Release/
+*.out
+*.obj
+*.map
+*_linkInfo.xml
+
+# Archives
+*.tar.gz
+*.zip
+
+# Editors and operating systems
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
